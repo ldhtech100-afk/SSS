@@ -1,0 +1,26 @@
+
+> dashboard@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1139ms
+No records found in sheet. Falling back to mock data if configured.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET / 200 in 2.6s (compile: 510ms, render: 2.1s)
+No records found in sheet. Falling back to mock data if configured.
+The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+ GET / 200 in 789ms (compile: 6ms, render: 783ms)
+No records found in sheet. Falling back to mock data if configured.
+ GET /sdm/jagraon 200 in 964ms (compile: 646ms, render: 318ms)
+No records found in sheet. Falling back to mock data if configured.
+ GET /smo/smo-1 200 in 933ms (compile: 656ms, render: 277ms)
